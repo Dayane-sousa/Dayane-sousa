@@ -1,6 +1,6 @@
 ### Hello!
 
-Sou estudante de Análise e Desenvolvimento de Sistemas pelo Centro Universitário Unibta. 
+Sou estudante de Análise e Desenvolvimento de Sistemas. 
 Atualmente o meu foco é no aprendizado das linguagem **Python** e **JavaScript**. Também exploro áreas como **cibersegurança**, **desenvolvimento web** e **criação de jogos**, buscando ampliar minhas habilidades no universo da tecnologia.
 
 ---
